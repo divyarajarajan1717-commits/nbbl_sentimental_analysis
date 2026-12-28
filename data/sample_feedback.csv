@@ -1,0 +1,29 @@
+feedback_ref,feedback_date,agent_institution,agent_id,channel,payment_mode,biller_category,rating,feedback
+SAMPLE-001,2026-12-01,Sample AI Alpha,AGT-101,Agent counter,Cash,Electricity,5,Paid my electricity bill at the shop in two minutes and got the receipt immediately. Very good.
+SAMPLE-002,2026-12-02,Sample AI Bravo,AGT-202,Mobile app,UPI,Electricity,1,Rs 1450 got debited but my electricity bill still shows unpaid after 3 days. They will cut the power!
+SAMPLE-003,2026-12-03,Sample AI Charlie,AGT-303,Agent counter,Cash,Gas,1,Agent took 50 rupees extra and refused to give any receipt.
+SAMPLE-004,2026-12-04,Sample AI Delta,AGT-404,Business correspondent,AePS,Loan repayment,2,AePS payment failed but amount was deducted from my account. No one is telling when it will come back.
+SAMPLE-005,2026-12-05,Sample AI Alpha,AGT-100,Mobile app,UPI,DTH,4,"DTH recharge was quick and easy, happy with it."
+SAMPLE-006,2026-12-06,Sample AI Bravo,AGT-201,Website,Debit card,Water,2,Water bill is not fetching on your website since morning.
+SAMPLE-007,2026-12-07,Sample AI Charlie,AGT-302,Agent counter,Cash,Insurance,1,I paid my insurance premium in cash but the company says nothing received and my policy may lapse.
+SAMPLE-008,2026-12-08,Sample AI Delta,AGT-403,Mobile app,Credit card,Credit card bill,3,Payment went through but confirmation SMS came after one day. I was worried.
+SAMPLE-009,2026-12-09,Sample AI Alpha,AGT-104,Branch,Net banking,Education fees,5,Staff explained everything patiently. Thank you so much.
+SAMPLE-010,2026-12-10,Sample AI Bravo,AGT-200,Mobile app,UPI,Mobile postpaid,1,Money got debited twice for the same mobile bill. Refund it.
+SAMPLE-011,2026-12-11,Sample AI Charlie,AGT-301,Agent counter,Cash,Municipal tax,2,Agent was rude and made me wait 40 minutes while chatting on phone.
+SAMPLE-012,2026-12-12,Sample AI Delta,AGT-402,IVR,UPI,Broadband,2,"IVR menu is very confusing, I could not understand how to raise a complaint."
+SAMPLE-013,2026-12-13,Sample AI Alpha,AGT-103,Agent counter,Cash,Electricity,4,"Good service, only the queue was a bit long."
+SAMPLE-014,2026-12-14,Sample AI Bravo,AGT-204,Mobile app,Prepaid wallet,Gas,1,Refund for the failed gas payment has not come for ten days. Very frustrating.
+SAMPLE-015,2026-12-15,Sample AI Charlie,AGT-300,Agent counter,UPI,Electricity,1,"Bhai agent ne paise le liye lekin bill pay hi nahi hua, ab late fee lag gayi."
+SAMPLE-016,2026-12-16,Sample AI Delta,AGT-401,Website,Net banking,Loan repayment,5,EMI paid smoothly and reference number was shown instantly. I trust this service.
+SAMPLE-017,2026-12-17,Sample AI Alpha,AGT-102,Mobile app,Debit card,Water,3,App works fine but it crashes sometimes on my old phone.
+SAMPLE-018,2026-12-18,Sample AI Bravo,AGT-203,Mobile app,UPI,Electricity,1,Someone debited money from my account for a bill I never paid. I think this is fraud.
+SAMPLE-019,2026-12-19,Sample AI Charlie,AGT-304,Business correspondent,AePS,Gas,5,"In our village this agent is a big help, no need to travel to town now."
+SAMPLE-020,2026-12-20,Sample AI Delta,AGT-400,Agent counter,Cash,DTH,2,Recharge was done for the wrong customer ID and the agent says it is not his fault.
+SAMPLE-021,2026-12-21,Sample AI Alpha,AGT-101,Website,Credit card,Insurance,3,Is there any convenience fee for paying insurance by credit card?
+SAMPLE-022,2026-12-22,Sample AI Bravo,AGT-202,Mobile app,UPI,Broadband,2,"Great, pending again. Third time this week. Fantastic service."
+SAMPLE-023,2026-12-23,Sample AI Charlie,AGT-303,Agent counter,Cash,Electricity,4,Bill paid and receipt given. Nothing to complain.
+SAMPLE-024,2026-12-24,Sample AI Delta,AGT-404,Mobile app,UPI,Water,5,"Cashless water bill payment was super easy, loved it."
+SAMPLE-025,2026-12-25,Sample AI Alpha,AGT-100,Agent counter,Cash,Mobile postpaid,2,Kattanam katti irandu naal aagiyum bill update aagala. Romba kashtama irukku.
+SAMPLE-026,2026-12-26,Sample AI Bravo,AGT-201,Branch,Cash,Loan repayment,4,Branch staff helped me track my complaint and it was solved quickly.
+SAMPLE-027,2026-12-27,Sample AI Charlie,AGT-302,Mobile app,UPI,Municipal tax,1,App charged me extra platform fee without showing it before payment.
+SAMPLE-028,2026-12-28,Sample AI Delta,AGT-403,Agent counter,Cash,Gas,1,Agent asked for my ATM PIN to complete the payment. This felt very unsafe.
